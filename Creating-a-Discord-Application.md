@@ -20,7 +20,7 @@ Download the [assets](https://github.com/colinhartigan/valorant-rpc/tree/v2/asse
 
 ## Setting up OAuth2
 
-To authorize your Discord application, VALORANT-RPC runs a local webserver to handle authorization callback at `https://127.0.0.1:6969` 
+To authorize your Discord application with a user's Discord account, VALORANT-RPC runs a local webserver to handle authorization callback at `https://127.0.0.1:6969` 
 
 Enter the webserver url in the *Redirects* box and save
 
