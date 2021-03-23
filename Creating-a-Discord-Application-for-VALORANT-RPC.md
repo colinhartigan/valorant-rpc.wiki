@@ -47,6 +47,6 @@ After whitelisting, the other users must [replace the client id and client secre
 
 ## All done!
 
-Upon [restarting the application](https://github.com/colinhartigan/valorant-rpc/blob/v2/README.md#restarting-the-application), Discord should show a modal requesting the user to authorize the Discord application
+Upon [restarting the application](https://github.com/colinhartigan/valorant-rpc/blob/v2/README.md#restarting-the-application), Discord should show a modal requesting the user to authorize the Discord application, and if your VALORANT party is open, you should see an option on Discord to invite the channel to your party!
 
 ![image](https://user-images.githubusercontent.com/42125428/112076228-67336c80-8b50-11eb-9644-514ea766108e.png)
